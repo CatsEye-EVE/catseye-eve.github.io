@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noai, noimageai">
+<!-- the page runs the Cat's Eye app's own files from /CatsEye/ (same host) and asks ESI for object names -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://esi.evetech.net; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#151618">
+<title>D-scan · Cat's Eye</title>
+<meta name="description" content="Paste an EVE Online d-scan and read it by distance band and hull class, then share it as a short link. Part of Cat's Eye.">
+<link rel="canonical" href="https://catseye-eve.github.io/d/">
+<link rel="icon" type="image/png" sizes="32x32" href="/CatsEye/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/CatsEye/assets/icon-180.png">
+<link rel="stylesheet" href="/CatsEye/app/fonts.css">
+<link rel="stylesheet" href="/CatsEye/app/map.css">
+<link rel="stylesheet" href="/CatsEye/app/dscan-page.css">
+<script src="/CatsEye/app/theme.js"></script>
+</head>
+<body>
+<div id="dp"><noscript><p><a href="/CatsEye/">Cat's Eye</a></p></noscript></div>
+<script src="boot.js"></script>
+</body>
+</html>
