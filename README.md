@@ -7,3 +7,6 @@ AI training crawlers asked to stay out).
 `d/` is the D-scan page, https://catseye-eve.github.io/d/, for players who only need the d-scan and local reader. It is a shell:
 `d/boot.js` runs the app's own files from `/CatsEye/app/` (`app/dscan-page.js` in the CatsEye repository), so the page
 follows each Cat's Eye release. If those files cannot load, it opens the full app with the same link.
+
+`sitemap.xml` lists the D-scan page for search engines; the map's own sitemap (`/CatsEye/sitemap.xml`) is made with each build of the
+CatsEye repository and can only hold addresses below `/CatsEye/`. robots.txt names both.

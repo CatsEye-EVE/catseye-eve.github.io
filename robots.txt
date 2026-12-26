@@ -32,3 +32,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://catseye-eve.github.io/CatsEye/sitemap.xml
+Sitemap: https://catseye-eve.github.io/sitemap.xml
