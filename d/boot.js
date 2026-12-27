@@ -9,7 +9,10 @@
   function full() {
     if (gone) return;
     gone = true;
-    var m = /^#(?:(ds|lc)=)?([zjb][A-Za-z0-9_-]{4,})$/.exec(location.hash);
+    if (location.hash === '#opi') return location.replace(APP + '#utab-opi');
+    // The full app opens a share code before it knows whether it holds a scan, local or an analysis.
+    if (/^#[ac-ikm-yA-HJ-NP-Z2-9]{6}$/.test(location.hash)) return location.replace(APP + '#op=' + location.hash.slice(1));
+    var m = /^#(?:(ds|lc|op)=)?([zjb][A-Za-z0-9_-]{4,})$/.exec(location.hash);
     location.replace(APP + (m ? '#' + (m[1] || 'ds') + '=' + m[2] : ''));
   }
   // fetched together, run in order (async = false)
