@@ -10,3 +10,7 @@ follows each Cat's Eye release. If those files cannot load, it opens the full ap
 
 `sitemap.xml` lists the D-scan page for search engines; the map's own sitemap (`/CatsEye/sitemap.xml`) is made with each build of the
 CatsEye repository and can only hold addresses below `/CatsEye/`. robots.txt names both.
+
+`c852ce653cbf3849ca9b15fdc10f460d.txt` is the public IndexNow key: it shows Bing, Naver, Yandex and others that reports about changed pages come from this site.
+The CatsEye repository sends them after each deploy (`tools/indexnow.js`, same key), also for the pages in `sitemap.xml` here, whose
+`lastmod` says when they changed. A search engine asks for the file again, so it stays; on another host it has to lie at the root there too.
